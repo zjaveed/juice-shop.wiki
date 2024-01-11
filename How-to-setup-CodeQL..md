@@ -7,7 +7,8 @@ Make a fork by clicking on `Fork`.
 
 Make sure to choose your account and provide a name if `juice-shop` not available.
 
-![image](https://github.com/zjaveed/juice-shop/assets/6940132/f134a9f8-7e36-4911-ba5d-77cfb6893930)
+![image](https://github.com/zjaveed/juice-shop/assets/6940132/69c2a190-6e45-452d-9627-7dc3502ef0de)
+
 
 # Task 2: Enable Advance Security
 
