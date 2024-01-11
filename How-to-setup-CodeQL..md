@@ -25,6 +25,10 @@ Make a fork by clicking on `Fork`.
 * In our case it has detected `JavaScript / TypeScript`, `Python` and `Java / Kotlin`. Please confirm `Enable CodeQL` to enable default setup. As Java is a compiled language, it will try automatically to find the build file from the repository. 
 <img width="480" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/10967a26-a26f-4c7b-93a0-81f38e774e3e">
 
+* Wait for few minutes and then Navigate to `Security` Tab and then click on `Code scanning`. Here we can see warnings along with severity level. Also click on `Tool status` to observe if tool configuration is throwing some warnings or errors. If we have to disable default setup, then we have to do it in `Settings` and in `Tool Status` remove tools configuration files. 
+
+<img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/519552de-62c1-4e33-8718-19c1d4fbadf8">
+
 
 # Task 4: CodeQL Advance Setup.
 > ## Simple Setup 
