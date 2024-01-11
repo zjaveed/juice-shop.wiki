@@ -33,8 +33,8 @@ Make a fork by clicking on `Fork`.
 # Task 4: CodeQL Advance Setup.
 > ## Simple Setup 
 > ## Ignore Directories
-> ## Ignore Certain Files
 > ## Matrix Language
+> ## Ignore Certain Files
 > ## Conditional Flow
 > ## Custom Commands for Compiled Languages
 # Task 4: Ruleset
