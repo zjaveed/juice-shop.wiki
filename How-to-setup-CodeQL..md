@@ -1,6 +1,6 @@
 # Fork 
 # Enable Advance Security
-# CodeQl Default Setup 
+# CodeQL Default Setup 
 # CodeQL Advance Setup.
 > ## Simple Setup 
 > ## Ignore Directories
@@ -9,3 +9,6 @@
 > ## Conditional Flow
 > ## Custom Commands for Compiled Languages
 # Ruleset
+> ## Branch Protection 
+> ## Enforce Security Checks
+> ## Create a Pull Request 
