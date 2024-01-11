@@ -1,20 +1,22 @@
 # Task 1: Create a Fork 
 
-Open your browser and navigate to [https://github.com/zjaveed/juice-shop/](https://github.com/zjaveed/juice-shop/)  
+* Open your browser and navigate to [https://github.com/zjaveed/juice-shop/](https://github.com/zjaveed/juice-shop/)  
 Make a fork by clicking on `Fork`. 
 
-![image](https://github.com/zjaveed/juice-shop/assets/6940132/ae8911b6-2ac0-4d1f-9e75-f92da2ad474f)
+<img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/0d0c9502-182c-420b-851f-fd2f47e643b4">
 
-Make sure to choose your account and provide a name if `juice-shop` not available.
+* Make sure to choose your account and provide a name if `juice-shop` not available.
 
-![image](https://github.com/zjaveed/juice-shop/assets/6940132/69c2a190-6e45-452d-9627-7dc3502ef0de)
+<img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/282f58f7-d38f-46f9-9753-9368ca6abe26">
 
 
 # Task 2: Enable Advance Security
 
-Once you have forked the repository, now you have the complete control of this repository. Click on `Settings` and then `Code security and analysis`. Here you can see all settings regarding security. 
+* Once you have forked the repository, now you have the complete control of this repository. Click on `Settings` and then `Code security and analysis`. Here you can see all settings regarding security. 
+* Make sure that you have enabled all the Settings. 
 
-![image](https://github.com/zjaveed/juice-shop/assets/6940132/0ae92db0-0393-411c-8ded-0f9bd785e841)
+<img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/de0634ea-1751-4fa4-8c4f-36c638eed577">
+
 
 # Task 3: CodeQL Default Setup 
 # Task 4: CodeQL Advance Setup.
