@@ -22,7 +22,7 @@ Make a fork by clicking on `Fork`.
 * To enable CodeQL Default Setup, simply under Code Scanning, click on setup and select `Default Setup`. It will automatically detect the your repository language and will prompt you for default setup. 
 <img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/81c28ffb-14e5-4110-a02e-3b588ff487ad">
 
-* In our case it has detected `Javascript/Typescript`, `Python` and `Java/Kotlin`. Please confirm `Enable CodeQL` to enable default setup. As Java is a compiled language, it will try automatically to find the build file from the repository. 
+* In our case it has detected `JavaScript / TypeScript`, `Python` and `Java / Kotlin`. Please confirm `Enable CodeQL` to enable default setup. As Java is a compiled language, it will try automatically to find the build file from the repository. 
 <img width="480" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/10967a26-a26f-4c7b-93a0-81f38e774e3e">
 
 
