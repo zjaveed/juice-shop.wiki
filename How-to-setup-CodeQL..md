@@ -261,7 +261,7 @@ Make a [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-r
 
 > ## Scanning on Demand and on Schedule
 
-We can exclude some directories that will not be monitored for changes like `dependabot`. Also I recommend a routine build process as well as on-demand scan as best practice. 
+* As a best practice, We can exclude some directories that will not be monitored for changes like `dependabot`. Also I recommend a routine build process as well as on-demand scan to avoid any vulnerability in the code. 
 Please modify `CodeQl.yml` 
 
       name: "Code Scanning using CodeQL"
