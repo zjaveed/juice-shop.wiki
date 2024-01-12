@@ -53,6 +53,8 @@ Make a [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-r
  
 <img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/0bed9e33-9c76-4ecb-b27b-3016fd2e7a7a">
 
+
+
 > ## Initial Setup 
 
 * In `Code security and analysis` under Code scanning, select `Set up` and click on `Advanced`. GitHub advance AI system will prepare a best suited `Codeql.yml`  file content. Please replace the content of the file with the following. 
@@ -101,6 +103,7 @@ Make a [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-r
           with:
             category: "javascript-typescript"
 ***
+
 
 > ## Ignore Directories or Certain Files
 
