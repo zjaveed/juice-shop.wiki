@@ -116,6 +116,9 @@ Make a [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-r
 
 > ## Matrix Language
 
+A [Matrix Strategy](https://docs.github.com/en/actions/using-jobs/using-a-matrix-for-your-jobs) lets you use variables in a single job definition to automatically create multiple job runs that are based on the combinations of the variables. For example, you can use a matrix strategy to test your code in multiple versions of a language or on multiple operating systems / languages. As our code has Javascript, Python and Java, so we can use the same action with help of matrix strategy.
+
+
       name: "Code Scanning using CodeQL"
       
       on:
@@ -170,6 +173,8 @@ Make a [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-r
 <img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/ee426c44-28dd-43b8-9189-9aba0f909e86">
 
 > ## Compiled Language and Conditional Flow
+
+Nowadays, enterprise solutions are programmed with compiled as well as with languages having an interpreter. GitHub Action provides native support for compiled languages and we can customise our action to call build system for compilation as a tool chain process. In following example, we will use `Java` as a compiled language and `maven` to build java project.
 
       name: "Code Scanning using CodeQL"
       on:
