@@ -34,7 +34,12 @@ Make a [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-r
 
 <img width="480" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/10967a26-a26f-4c7b-93a0-81f38e774e3e">
 
-* Wait for few minutes and then Navigate to `Security` Tab and then click on `Code scanning`. Here we can see warnings along with their severity level. Also click on `Tool status` to observe if tool configuration is throwing any warning or error. If we have to disable default setup, then we have to do it in `Settings` and in `Tool Status` remove tools configuration files. 
+* Wait for few minutes and then Navigate to `Security` Tab and then click on `Code scanning`. Here we can see warnings along with their severity level. 
+
+<img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/1f479270-6755-4505-ada9-8549333d2b8a">
+
+
+Also click on `Tool status` to observe if tool configuration is throwing any warning or error. If we have to disable default setup, then we have to do it in `Settings` and in `Tool Status` remove tools configuration files. 
 
 <img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/d344d9a7-f1d1-4fc3-89b1-346da7ccba0a">
 
