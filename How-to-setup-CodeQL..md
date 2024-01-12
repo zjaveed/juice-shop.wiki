@@ -90,6 +90,16 @@ Make a fork by clicking on `Fork`.
 
 > ## Ignore Directories
 
+ # Initializes the CodeQL tools for scanning.
+    - name: Initialize CodeQL
+      uses: github/codeql-action/init@v3
+      with:
+        languages: javascript-typescript
+        config: |
+            paths-ignore:
+              - /data/static/codefixes/*.ts
+
+
 > ## Matrix Language
 
 > ## Ignore Certain Files
