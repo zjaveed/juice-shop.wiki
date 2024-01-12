@@ -33,11 +33,11 @@ Make a fork by clicking on `Fork`.
 # Task 4: CodeQL Advance Setup.
 * Code Scannings using Advance Setup requires that repository has `Actions` enabled. 
 <img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/b4829b02-de21-48a5-a9e3-1c04e2595855">
-If your repository doesn't have access to GitHub hosted runners (paid plan for private repositories) then you have to create 'self-hosted' Runners. For this demo we recommend to create three 'self-hosted' Runners. 
+* If your repository doesn't have access to GitHub hosted runners (paid plan for private repositories) then you have to create 'self-hosted' Runners. For this demo we recommend to create three 'self-hosted' Runners. 
  
 <img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/0bed9e33-9c76-4ecb-b27b-3016fd2e7a7a">
 
-> ## Simple Setup 
+> ## Initial Setup 
 > ## Ignore Directories
 > ## Matrix Language
 > ## Ignore Certain Files
