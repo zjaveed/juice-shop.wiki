@@ -102,6 +102,55 @@ Make a fork by clicking on `Fork`.
 
 > ## Matrix Language
 
+      name: "Code Scanning using CodeQL"
+      
+      on:
+        push:
+          branches: [ "main" ]
+        pull_request:
+          branches: [ "main" ]
+        
+      jobs:
+        analyze:
+          name: Analyze
+          runs-on: self-hosted
+      
+          strategy:
+            fail-fast: false
+            matrix:
+              language: [ 'javascript', 'python' ]
+        
+          steps:
+          - name: Code Language 
+            run: echo ${{ matrix.language }}
+          
+          - name: Checkout repository
+            uses: actions/checkout@v4
+      
+          # setup nodejs
+          - name: Setup Node for Python or JS Only
+            uses: actions/setup-node@v4
+            with:
+              node-version: 18
+          
+          # Initializes the CodeQL tools for scanning.
+          # ignore some files
+          - name: Initialize CodeQL
+            uses: github/codeql-action/init@v3
+            with:
+              languages: ${{ matrix.language }}
+              config: |
+                  paths-ignore:
+                    - /data/static/codefixes/*.ts
+             
+      
+          # Perform analysis and upload result back to GitHub
+          - name: Perform CodeQL Analysis
+            uses: github/codeql-action/analyze@v3
+            with:
+              category: "/language:${{matrix.language}}"
+
+
 > ## Ignore Certain Files
 
 > ## Conditional Flow
