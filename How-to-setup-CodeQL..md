@@ -44,48 +44,49 @@ Make a fork by clicking on `Fork`.
 * In `Code security and analysis` under Code scanning, select `Set up` and click on `Advanced`. GitHub advance AI system will prepare a best suited `Codeql.yml`  file content. Please replace the content of the file with the following. 
 
 
-# For most projects, this workflow file will not need changing; you simply need
-# to commit it to your repository
-#
-name: "CodeQL"
 
-on:
-  push:
-    branches: [ "main" ]
-  pull_request:
-    branches: [ "main" ]
-  
-jobs:
-  analyze:
-    name: Analyze
-    runs-on: self-hosted
 
-    strategy:
-      fail-fast: false
-  
-    steps:
-    - name: Checkout repository
-      uses: actions/checkout@v4
+***
 
-    # setup nodejs
-    - name: Setup Node for Python or JS Only
-      uses: actions/setup-node@v4
-      with:
-        node-version: 18
+    name: "CodeQL"
     
-    # Initializes the CodeQL tools for scanning.
-    - name: Initialize CodeQL
-      uses: github/codeql-action/init@v3
-      with:
-        languages: javascript-typescript
-       
-
-    # Perform analysis and upload result back to GitHub
-    - name: Perform CodeQL Analysis
-      uses: github/codeql-action/analyze@v3
-      with:
-        category: "javascript-typescript"
-
+    on:
+      push:
+        branches: [ "main" ]
+      pull_request:
+        branches: [ "main" ]
+      
+    jobs:
+      analyze:
+        name: Analyze
+        runs-on: self-hosted
+    
+        strategy:
+          fail-fast: false
+      
+        steps:
+        - name: Checkout repository
+          uses: actions/checkout@v4
+    
+        # setup nodejs
+        - name: Setup Node for Python or JS Only
+          uses: actions/setup-node@v4
+          with:
+            node-version: 18
+        
+        # Initializes the CodeQL tools for scanning.
+        - name: Initialize CodeQL
+          uses: github/codeql-action/init@v3
+          with:
+            languages: javascript-typescript
+           
+    
+        # Perform analysis and upload result back to GitHub
+        - name: Perform CodeQL Analysis
+          uses: github/codeql-action/analyze@v3
+          with:
+            category: "javascript-typescript"
+***
 
 > ## Ignore Directories
 
