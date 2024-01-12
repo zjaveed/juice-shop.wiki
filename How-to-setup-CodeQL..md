@@ -19,7 +19,7 @@ Make a [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-r
 # Task 2: Enable Advance Security
 
 * Once you have forked the repository, now you have the complete control of this repository. Click on `Settings` and then `Code security and analysis`. Here you can see all settings regarding security. 
-* Make sure that you have enabled all the Settings. 
+* Make sure that you have enabled all the Settings. I would also recommend to enable [Dependabot](https://github.com/dependabot), a automated dependency updates built into GitHub. 
 
 <img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/de0634ea-1751-4fa4-8c4f-36c638eed577">
 
@@ -27,23 +27,24 @@ Make a [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-r
 # Task 3: CodeQL Default Setup 
 
 * To enable CodeQL Default Setup, simply under Code Scanning, click on setup and select `Default Setup`. It will automatically detect the your repository language and will prompt you for default setup. 
+
 <img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/81c28ffb-14e5-4110-a02e-3b588ff487ad">
 
 * In our case it has detected `JavaScript / TypeScript`, `Python` and `Java / Kotlin`. Please confirm `Enable CodeQL` to enable default setup. As Java is a compiled language, it will try automatically to find the build file from the repository. 
 
 <img width="480" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/10967a26-a26f-4c7b-93a0-81f38e774e3e">
 
-* Wait for few minutes and then Navigate to `Security` Tab and then click on `Code scanning`. Here we can see warnings along with severity level. Also click on `Tool status` to observe if tool configuration is throwing some warnings or errors. If we have to disable default setup, then we have to do it in `Settings` and in `Tool Status` remove tools configuration files. 
+* Wait for few minutes and then Navigate to `Security` Tab and then click on `Code scanning`. Here we can see warnings along with their severity level. Also click on `Tool status` to observe if tool configuration is throwing any warning or error. If we have to disable default setup, then we have to do it in `Settings` and in `Tool Status` remove tools configuration files. 
 
 <img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/d344d9a7-f1d1-4fc3-89b1-346da7ccba0a">
 
 
 # Task 4: CodeQL Advance Setup
 
-* Code Scannings using Advance Setup requires that repository has `Actions` enabled. 
+* Code Scannings using Advance Setup requires that repository has [Actions](https://docs.github.com/en/actions) enabled. 
 <img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/b4829b02-de21-48a5-a9e3-1c04e2595855">
 
-* If your repository doesn't have access to GitHub hosted runners (paid plan for private repositories) then you have to create 'self-hosted' Runners. For this demo we recommend to create three 'self-hosted' Runners. 
+* If your repository doesn't have access to [GitHub-hosted runners](https://docs.github.com/en/actions/using-github-hosted-runners/about-github-hosted-runners) (paid plan for private repositories) then you have to create [self-hosted](https://docs.github.com/en/actions/hosting-your-own-runners/managing-self-hosted-runners/about-self-hosted-runners) Runners. For this demo we recommend to create three 'self-hosted' Runners. 
  
 <img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/0bed9e33-9c76-4ecb-b27b-3016fd2e7a7a">
 
