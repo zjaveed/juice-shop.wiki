@@ -41,6 +41,54 @@ Make a fork by clicking on `Fork`.
 
 > ## Initial Setup 
 
+* In `Code security and analysis` under Code scanning, select `Set up` and click on `Advanced`. GitHub advance AI system will prepare a best suited `Codeql.yml`  file content. Please replace the content of the file with the following. 
+
+
+`name: "CodeQL"`
+
+`on:`
+  `push:`
+    `branches: [ "main" ]`
+  `pull_request:`
+    `branches: [ "main" ]`
+
+`jobs:`
+  `analyze:`
+    `name: Analyze`
+    
+    `runs-on: ${{ (matrix.language == 'swift' && 'macos-latest') || 'ubuntu-latest' }}`
+    `timeout-minutes: ${{ (matrix.language == 'swift' && 120) || 360 }}`
+    `permissions:`
+      `# required for all workflows`
+      `security-events: write`
+
+      `# only required for workflows in private repositories`
+      `actions: read`
+      `contents: read`
+
+    `strategy:`
+      `fail-fast: false`
+    
+        
+    `steps:`
+    `- name: Checkout repository`
+      `uses: actions/checkout@v4`
+
+    `# Initializes the CodeQL tools for scanning.`
+    `- name: Initialize CodeQL`
+      `uses: github/codeql-action/init@v3`
+      `with:`
+        `languages: 'javascript-typescript'`
+   
+
+    `# Analysis result and upload them`
+    `- name: Perform CodeQL Analysis`
+      `uses: github/codeql-action/analyze@v3`
+      `with:`
+        `category: "/language:javascript-typescript"`
+
+
+
 > ## Ignore Directories
 
 > ## Matrix Language
