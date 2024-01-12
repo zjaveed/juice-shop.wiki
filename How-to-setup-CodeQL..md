@@ -39,7 +39,7 @@ Make a [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-r
 <img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/1f479270-6755-4505-ada9-8549333d2b8a">
 
 
-Also click on `Tool status` to observe if tool configuration is throwing any warning or error. If we have to disable default setup, then we have to do it in `Settings` and in `Tool Status` remove tools configuration files. 
+* Also click on `Tool status` to observe if tool configuration is throwing any warning or error. If we have to disable default setup, then we have to do it in `Settings` and in `Tool Status` remove tools configuration files. 
 
 <img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/d344d9a7-f1d1-4fc3-89b1-346da7ccba0a">
 
