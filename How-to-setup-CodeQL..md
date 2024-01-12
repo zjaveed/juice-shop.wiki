@@ -1,7 +1,13 @@
+GitHub offers a range of features designed to enhance and uphold the quality of your codebase. Some of these features, such as the dependency graph and Dependabot alerts, are accessible across all plans. On the other hand, certain advanced security functionalities necessitate a GitHub Advanced Security (GHAS) subscription, coupled with [CodeQL](https://codeql.github.com/). This tutorial will provide a systematic walkthrough on 'How to Setup/Enable Advanced Security using CodeQL in GitHub.'
+
+GitHub presents two modes for Advanced Security implementation. For public repositories, a straightforward CodeQL setup can be activated with a single click. However, for an advanced CodeQL configuration, a deeper understanding of 'GitHub Actions' is required. Furthermore, access to 'Runners' is imperative to execute a customized CodeQL setup.
+
+This guide will comprehensively cover both configurations, offering a step-by-step approach to facilitate the setup process. I have used famous [juice-shop](https://github.com/juice-shop/juice-shop) public repo ([MIT License](https://github.com/juice-shop/juice-shop/blob/master/LICENSE)) and modified it to include Java and Visual Studio code. 
+
 # Task 1: Create a Fork 
 
 * Open your browser and navigate to [https://github.com/zjaveed/juice-shop/](https://github.com/zjaveed/juice-shop/)  
-Make a fork by clicking on `Fork`. 
+Make a [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) by clicking on `Fork`. 
 
 <img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/0d0c9502-182c-420b-851f-fd2f47e643b4">
 
@@ -19,10 +25,12 @@ Make a fork by clicking on `Fork`.
 
 
 # Task 3: CodeQL Default Setup 
+
 * To enable CodeQL Default Setup, simply under Code Scanning, click on setup and select `Default Setup`. It will automatically detect the your repository language and will prompt you for default setup. 
 <img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/81c28ffb-14e5-4110-a02e-3b588ff487ad">
 
 * In our case it has detected `JavaScript / TypeScript`, `Python` and `Java / Kotlin`. Please confirm `Enable CodeQL` to enable default setup. As Java is a compiled language, it will try automatically to find the build file from the repository. 
+
 <img width="480" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/10967a26-a26f-4c7b-93a0-81f38e774e3e">
 
 * Wait for few minutes and then Navigate to `Security` Tab and then click on `Code scanning`. Here we can see warnings along with severity level. Also click on `Tool status` to observe if tool configuration is throwing some warnings or errors. If we have to disable default setup, then we have to do it in `Settings` and in `Tool Status` remove tools configuration files. 
