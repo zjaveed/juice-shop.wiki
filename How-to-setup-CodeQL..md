@@ -90,7 +90,7 @@ Make a fork by clicking on `Fork`.
 
 > ## Ignore Directories
 
- # Initializes the CodeQL tools for scanning.
+    # Initializes the CodeQL tools for scanning.
     - name: Initialize CodeQL
       uses: github/codeql-action/init@v3
       with:
