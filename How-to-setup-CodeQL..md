@@ -155,6 +155,13 @@ Make a fork by clicking on `Fork`.
 
 <img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/ee426c44-28dd-43b8-9189-9aba0f909e86">
 
+> ## Compiled Language
+
+            strategy:
+            fail-fast: false
+            matrix:
+              language: [ 'javascript', 'python', 'java' ]
+
 
 > ## Conditional Flow
 
