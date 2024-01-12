@@ -88,7 +88,7 @@ Make a fork by clicking on `Fork`.
             category: "javascript-typescript"
 ***
 
-> ## Ignore Directories
+> ## Ignore Directories or Certain Files
 
     # Initializes the CodeQL tools for scanning.
     - name: Initialize CodeQL
@@ -155,8 +155,6 @@ Make a fork by clicking on `Fork`.
 
 <img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/ee426c44-28dd-43b8-9189-9aba0f909e86">
 
-
-> ## Ignore Certain Files
 
 > ## Conditional Flow
 
