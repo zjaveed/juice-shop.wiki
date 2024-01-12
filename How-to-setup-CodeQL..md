@@ -253,6 +253,25 @@ Make a [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-r
 
 <img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/2d58f637-5792-4f1a-92b6-16291d61a48b">
 
+> ## Scanning on Demand and on Schedule
+
+We can exclude some directories that will not be monitored for changes like `dependabot`. Also I recommend a routine build process as well as on-demand scan as best practice. 
+Please modify `CodeQl.yml` 
+
+      name: "Code Scanning using CodeQL"
+      
+      on:
+        push:
+         branches:
+            - '**'
+            - '!dependabot/**'
+        workflow_dispatch:
+        pull_request:
+          branches:
+            - main
+        schedule:
+          - cron: "*/30 * * * *"
+
 
 # Task 4: Ruleset
 
