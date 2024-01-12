@@ -27,7 +27,7 @@ Make a fork by clicking on `Fork`.
 
 * Wait for few minutes and then Navigate to `Security` Tab and then click on `Code scanning`. Here we can see warnings along with severity level. Also click on `Tool status` to observe if tool configuration is throwing some warnings or errors. If we have to disable default setup, then we have to do it in `Settings` and in `Tool Status` remove tools configuration files. 
 
-<img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/519552de-62c1-4e33-8718-19c1d4fbadf8">
+<img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/d344d9a7-f1d1-4fc3-89b1-346da7ccba0a">
 
 
 # Task 4: CodeQL Advance Setup.
