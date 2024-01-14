@@ -301,3 +301,8 @@ Please modify `CodeQl.yml`
 
 > ## Create a Pull Request 
 
+<img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/c513f06a-6d12-47f1-98e3-d7ccc9a579ee">
+
+
+
+
