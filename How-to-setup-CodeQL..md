@@ -303,6 +303,8 @@ Please modify `CodeQl.yml`
 
 <img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/c513f06a-6d12-47f1-98e3-d7ccc9a579ee">
 
+<img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/e65e3ea1-438f-4d29-835c-556c2f32ff77">
 
+<img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/1f4d67a5-bf31-49ef-a783-746cf73c59bb">
 
 
