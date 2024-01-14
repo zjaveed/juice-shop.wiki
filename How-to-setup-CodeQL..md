@@ -289,7 +289,13 @@ Please modify `CodeQl.yml`
 
 # Task 4: Ruleset
 
+
+<img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/ede0edf4-fa16-4888-8da8-558cb1c9a696">
+
 > ## Branch Protection 
+
+<img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/0df371da-40db-42c0-ae90-6b779dca748b">
+
 
 > ## Enforce Security Checks
 
