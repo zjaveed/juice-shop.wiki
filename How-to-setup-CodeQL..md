@@ -289,17 +289,17 @@ Please modify `CodeQl.yml`
 
 # Task 4: Ruleset
 
+* A [GitHub Rulesets](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets) is a named list of rules that applies to a repository. You can create rulesets to control how people can interact with selected branches and tags in a repository. You can control things like who can push commits to a certain branch, or who can delete or rename a tag.
 
 <img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/ede0edf4-fa16-4888-8da8-558cb1c9a696">
 
-> ## Branch Protection 
+> ## Branch Protection Ruleset
 
 <img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/0df371da-40db-42c0-ae90-6b779dca748b">
 
 
-> ## Enforce Security Checks
+> ## Required Workflow and Enforce Security Checks
 
-> ## Create a Pull Request 
 
 <img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/c513f06a-6d12-47f1-98e3-d7ccc9a579ee">
 
