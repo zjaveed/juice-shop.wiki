@@ -312,6 +312,14 @@ Please modify `CodeQl.yml`
 
 <img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/e65e3ea1-438f-4d29-835c-556c2f32ff77">
 
-<img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/1f4d67a5-bf31-49ef-a783-746cf73c59bb">
+As you can see we intentionally injected log4j vulnerability and codeQL scanning has intelligently identified it. You can further click on error to look further details of the vulnerability and how to fix it. 
+If you believe its false-positive or you still want to merge the code with current vulnerability you can also dismiss the warning. 
 
 
+During this exercise, we have learned
+- How to enable GitHub Advance Security
+- How to enable default setup 
+- How to remove CodeQL configurations
+- How to setup CodeQL advance set up
+- How to enforce Required Workflow using GitHub Rulesets 
+- Some best practices around Actions, Pull request etc. 
