@@ -55,7 +55,7 @@ Make a [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-r
 
 
 
-> ## Initial Setup 
+## Initial Setup 
 
 * In `Code security and analysis` under Code scanning, select `Set up` and click on `Advanced`. GitHub advance AI system will prepare a best suited `Codeql.yml`  file content. Please replace the content of the file with the following. 
 
@@ -105,7 +105,7 @@ Make a [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-r
 ***
 
 
-> ## Ignore Directories or Certain Files
+## Ignore Directories or Certain Files
 
     # Initializes the CodeQL tools for scanning.
     - name: Initialize CodeQL
