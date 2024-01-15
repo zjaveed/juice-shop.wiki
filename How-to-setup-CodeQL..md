@@ -117,7 +117,7 @@ Make a [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-r
               - /data/static/codefixes/*.ts
 
 
-> ## Matrix Language
+## Matrix Language
 
 A [Matrix Strategy](https://docs.github.com/en/actions/using-jobs/using-a-matrix-for-your-jobs) lets you use variables in a single job definition to automatically create multiple job runs that are based on the combinations of the variables. For example, you can use a matrix strategy to test your code in multiple versions of a language or on multiple operating systems / languages. As our code has Javascript, Python and Java, so we can use the same action with help of matrix strategy.
 
@@ -175,7 +175,7 @@ A [Matrix Strategy](https://docs.github.com/en/actions/using-jobs/using-a-matrix
 
 <img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/ee426c44-28dd-43b8-9189-9aba0f909e86">
 
-> ## Compiled Language and Conditional Flow
+## Compiled Language and Conditional Flow
 
 Nowadays, enterprise solutions are programmed with compiled as well as with languages having an interpreter. GitHub Action provides native support for compiled languages and we can customise our action to call build system for compilation as a tool chain process. In following example, we will use `Java` as a compiled language and `maven` to build java project.
 
@@ -267,7 +267,7 @@ Nowadays, enterprise solutions are programmed with compiled as well as with lang
 
 <img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/2d58f637-5792-4f1a-92b6-16291d61a48b">
 
-> ## Scanning on Demand and on Schedule
+## Scanning on Demand and on Schedule
 
 * As a best practice, We can exclude some directories that will not be monitored for changes like `dependabot`. Also I recommend a routine build process as well as on-demand scan to avoid any vulnerability in the code. 
 Please modify `CodeQl.yml` 
@@ -295,13 +295,13 @@ Please modify `CodeQl.yml`
 <img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/ede0edf4-fa16-4888-8da8-558cb1c9a696">
 
 
-> ## Branch Protection Ruleset
+## Branch Protection Ruleset
 * Enable, `require a pull request before merging` and `Required approvals` to 1. Also enable `Require status checks to pass`. Click on `Add checks`. If your workflow has successfully completed once, you can start typing 'Java' and a list will automatically fetch possible code-scanning checks from configuration file. Add  Code Scanning for `Java`, `Javascript` and for `Python`. click create and save. 
 
 <img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/0df371da-40db-42c0-ae90-6b779dca748b">
 
 
-> ## Required Workflow and Enforce Security Checks
+## Required Workflow and Enforce Security Checks
 
 
 <img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/c513f06a-6d12-47f1-98e3-d7ccc9a579ee">
