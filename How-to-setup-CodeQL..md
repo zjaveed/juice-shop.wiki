@@ -290,10 +290,13 @@ Please modify `CodeQl.yml`
 # Task 4: Ruleset
 
 * A [GitHub Rulesets](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets) is a named list of rules that applies to a repository. You can create rulesets to control how people can interact with selected branches and tags in a repository. You can control things like who can push commits to a certain branch, or who can delete or rename a tag.
+* For our this task, lets create a ruleset, give it a meaningful name, enable it, apply on default branch and you can add admin as to 'by-pass' rule as well. 
 
 <img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/ede0edf4-fa16-4888-8da8-558cb1c9a696">
 
+
 > ## Branch Protection Ruleset
+* Enable, `require a pull request before merging` and `Required approvals` to 1. Also enable `Require status checks to pass`. Click on `Add checks`. If your workflow has successfully completed once, you can start typing 'Java' and a list will automatically fetch possible code-scanning checks from configuration file. Add  Code Scanning for `Java`, `Javascript` and for `Python`. click create and save. 
 
 <img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/0df371da-40db-42c0-ae90-6b779dca748b">
 
