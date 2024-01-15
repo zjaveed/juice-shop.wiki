@@ -20,7 +20,7 @@ Make a [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-r
 # Task 2: Enable Advance Security
 
 * Once you have forked the repository, now you have the complete control of this repository. Click on `Settings` and then `Code security and analysis`. Here you can see all settings regarding security. 
-* Make sure that you have enabled all the Settings. I would also recommend to enable [Dependabot](https://github.com/dependabot), a automated dependency updates built into GitHub. 
+* Make sure that you have enabled all the Settings. I would also recommend to enable [Dependabot](https://github.com/dependabot), an automated dependency updates built into GitHub. 
 
 <img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/de0634ea-1751-4fa4-8c4f-36c638eed577">
 
@@ -45,9 +45,9 @@ Make a [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-r
 <img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/d344d9a7-f1d1-4fc3-89b1-346da7ccba0a">
 
 
-# Task 4: CodeQL Advance Setup
+# Task 4: CodeQL Advanced Setup
 
-* Code Scannings using Advance Setup requires that repository has [Actions](https://docs.github.com/en/actions) enabled. 
+* Code Scannings using Advanced Setup requires that repository has [Actions](https://docs.github.com/en/actions) enabled. 
 <img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/b4829b02-de21-48a5-a9e3-1c04e2595855">
 
 * If your repository doesn't have access to [GitHub-hosted runners](https://docs.github.com/en/actions/using-github-hosted-runners/about-github-hosted-runners) (paid plan for private repositories) then you have to create [self-hosted](https://docs.github.com/en/actions/hosting-your-own-runners/managing-self-hosted-runners/about-self-hosted-runners) Runners. For this demo we recommend to create three 'self-hosted' Runners. 
@@ -58,7 +58,8 @@ Make a [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-r
 
 ## Initial Setup 
 
-* In `Code security and analysis` under Code scanning, select `Set up` and click on `Advanced`. GitHub advance AI system will prepare a best suited `Codeql.yml`  file content. Please replace the content of the file with the following. 
+* In `Code security and analysis` under Code scanning, select `Set up` and click on `Advanced` (If you successfully removed Default Setup already). GitHub advanced AI system will prepare a best suited `Codeql.yml`  file content. Please replace the content of the file with the following. 
+Alternatively you can also select, `switch to advanced`.
 
 
 
@@ -178,7 +179,7 @@ A [Matrix Strategy](https://docs.github.com/en/actions/using-jobs/using-a-matrix
 
 ## Compiled Language and Conditional Flow
 
-Nowadays, enterprise solutions are programmed with compiled as well as with languages having an interpreter. GitHub Action provides native support for compiled languages and we can customise our action to call build system for compilation as a tool chain process. In following example, we will use `Java` as a compiled language and `maven` to build java project.
+Nowadays, Enterprise solutions are programmed with compiled as well as with languages having an interpreter. GitHub Actions provides native support for compiled languages and we can customise our workflow to call build system for compilation as a tool chain process. In the following example, we will use `Java` as a compiled language and `maven` to build java project.
 
       name: "Code Scanning using CodeQL"
       on:
@@ -290,8 +291,8 @@ Please modify `CodeQl.yml`
 
 # Task 4: Ruleset
 
-* A [GitHub Rulesets](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets) is a named list of rules that applies to a repository. You can create rulesets to control how people can interact with selected branches and tags in a repository. You can control things like who can push commits to a certain branch, or who can delete or rename a tag.
-* For our this task, lets create a ruleset, give it a meaningful name, enable it, apply on default branch and you can add admin as to 'by-pass' rule as well. 
+* A [GitHub Rulesets](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets) is a named list of rules that apply to a repository. You can create rulesets to control how people can interact with selected branches and tags in a repository. You can control things like who can push commits to a certain branch, or who can delete or rename a tag.
+* For this task, lets create a ruleset, give it a meaningful name, enable it, apply on default branch and you can add admin as to 'by-pass' rule as well. 
 
 <img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/ede0edf4-fa16-4888-8da8-558cb1c9a696">
 
@@ -303,7 +304,7 @@ Please modify `CodeQl.yml`
 
 
 ## Required Workflow and Enforce Security Checks
-* Please checkout code on your local machine or use [GitHub Codespaces](https://github.com/features/codespaces) to instantly start modifying the code in a `branch`. We have already create a ready to use `Task` that will introduce a java vulnerability into the codebase (see screenshot). Commit and Push the code. 
+* Please checkout code on your local machine or use [GitHub Codespaces](https://github.com/features/codespaces) to instantly start modifying the code in a `branch`. We have already created a ready to use `Task` that will introduce a java vulnerability into the codebase (see screenshot). Commit and Push the code. 
 
 <img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/c513f06a-6d12-47f1-98e3-d7ccc9a579ee">
 
