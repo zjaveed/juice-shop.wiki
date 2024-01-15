@@ -302,9 +302,11 @@ Please modify `CodeQl.yml`
 
 
 ## Required Workflow and Enforce Security Checks
-
+* Please checkout code on your local machine or use [GitHub Codespaces](https://github.com/features/codespaces) to instantly start modifying the code in a `branch`. We have already create a ready to use `Task` that will introduce a java vulnerability into the codebase (see screenshot). Commit and Push the code. 
 
 <img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/c513f06a-6d12-47f1-98e3-d7ccc9a579ee">
+
+* Navigate back to your repository and create a pull request. As we have enabled required workflow in previous section so GitHub will automatically start building the workflow on pull request. 
 
 <img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/e65e3ea1-438f-4d29-835c-556c2f32ff77">
 
