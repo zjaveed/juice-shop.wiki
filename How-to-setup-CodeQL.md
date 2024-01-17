@@ -306,6 +306,7 @@ Please modify `CodeQl.yml`
 ## Required Workflow and Enforce Security Checks
 * Please checkout code on your local machine or use [GitHub Codespaces](https://github.com/features/codespaces) to instantly start modifying the code in a `branch`. We have already created a ready to use `Task` that will introduce a java vulnerability into the codebase (see screenshot). Commit and Push the code. 
 * Alternatively you can apply patch,  patches.tgz file under patches/log4j-vulnerability 
+
 `tar -xzvf ./patches/log4j-vulnerability/patches.tgz`
 
 
