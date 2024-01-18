@@ -8,7 +8,7 @@ Task 3:  Disable Default CodeQL Setup and Remove Security Config
 
 Task 4:  Setup CodeQL Advance Setup with JavaScript and Python
 
-Task 5:  Add Support for Compile Language. i.e Java with custom Build Command. Make sure that you install prerequisite like Java Setup only for Java Section. 
+Task 5:  Add Support for Compiled Language. i.e Java with custom Build Command. Make sure that you install prerequisite like Java Setup only for Java Section. 
 
 Task 6:  Set up Ignore Directories and Files ( only for Scripting Languages)
 
