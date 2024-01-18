@@ -1,4 +1,4 @@
-Please complete the following task. 
+Please complete the following tasks. 
 
 ### 1. Task: Fork Repository and Enable GitHub Advanced Security
 
