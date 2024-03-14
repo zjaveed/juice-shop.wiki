@@ -7,12 +7,12 @@ This guide will comprehensively cover both configurations, offering a step-by-st
 
 # Task 1: Create a Fork 
 
-* Open your browser and navigate to [https://github.com/zjaveed/juice-shop/](https://github.com/zjaveed/juice-shop/)  
+* Open your browser and navigate to [https://github.com/zjaveed/CodeQL-Setup](https://github.com/zjaveed/CodeQL-Setup)  
 Make a [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) by clicking on `Fork`. 
 
-<img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/0d0c9502-182c-420b-851f-fd2f47e643b4">
+<img width="800" alt="image" src="https://github.com/zjaveed/CodeQL-Setup/assets/6940132/0d0c9502-182c-420b-851f-fd2f47e643b4">
 
-* Make sure to choose your account and provide a name if `juice-shop` not available.
+* Make sure to choose your account and provide a name if `CodeQL-Setup` not available.
 
 <img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/282f58f7-d38f-46f9-9753-9368ca6abe26">
 
@@ -22,14 +22,14 @@ Make a [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-r
 * Once you have forked the repository, now you have the complete control of this repository. Click on `Settings` and then `Code security and analysis`. Here you can see all settings regarding security. 
 * Make sure that you have enabled all the Settings. I would also recommend to enable [Dependabot](https://github.com/dependabot), an automated dependency updates built into GitHub. 
 
-<img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/de0634ea-1751-4fa4-8c4f-36c638eed577">
+<img width="800" alt="image" src="https://github.com/zjaveed/CodeQL-Setup/assets/6940132/de0634ea-1751-4fa4-8c4f-36c638eed577">
 
 
 # Task 3: CodeQL Default Setup 
 
 * To enable CodeQL Default Setup, simply under Code Scanning, click on setup and select `Default Setup`. It will automatically detect the your repository language and will prompt you for default setup. 
 
-<img width="800" alt="image" src="https://github.com/zjaveed/juice-shop/assets/6940132/81c28ffb-14e5-4110-a02e-3b588ff487ad">
+<img width="800" alt="image" src="https://github.com/zjaveed/CodeQL-Setup/assets/6940132/81c28ffb-14e5-4110-a02e-3b588ff487ad">
 
 * In our case it has detected `JavaScript / TypeScript`, `Python` and `Java / Kotlin`. Please confirm `Enable CodeQL` to enable default setup. As Java is a compiled language, it will try automatically to find the build file from the repository. 
 
